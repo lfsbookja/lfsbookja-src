@@ -38,6 +38,25 @@
 @z
 
 @x
+      <para>2026-11-17</para>
+      <itemizedlist>
+        <listitem>
+          <para>[xry111] - Update glibc upstream fixes patch (Security
+          Update). Fixes <ulink
+          url="&lfs-ticket-root;6084">#6084</ulink>.</para>
+        </listitem>
+      </itemizedlist>
+@y
+      <para>2026-11-17</para>
+      <itemizedlist>
+        <listitem>
+          <para>[xry111] - glibc upstream fixes patch (セキュリティアップデート) のアップデート。<ulink
+          url="&lfs-ticket-root;6084">#6084</ulink> を Fix に。</para>
+        </listitem>
+      </itemizedlist>
+@z
+
+@x
       <para>2026-11-15</para>
       <itemizedlist>
         <listitem>

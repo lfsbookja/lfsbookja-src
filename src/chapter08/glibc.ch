@@ -40,14 +40,14 @@
     url='&man;tanh.3'>tanh(3)</ulink> function to crash
     on some old x86_64 processors, one causing some packages using gnulib
     to hang indefinitely at runtime, some causing building or testing
-    failures with parallel <command>make</command> jobs, and seven security
+    failures with parallel <command>make</command> jobs, and nine security
     vulnerabilities:</para>
 @y
     <para>
     glibc 2.44 のリリース以降に認識されている不具合に対処します。
     その不具合とは <ulink role='man'
     url='&man;tanh.3'>tanh(3)</ulink> 関数が古い x86_64 プロセッサー上においてクラッシュするものであり、また gnulib を利用するパッケージの中には、実行時に永久にハングしてしまうものがあります。
-    さらに <command>make</command> による並行ジョブを行うとビルド時やテスト時に失敗し、また 7 つのセキュリティぜい弱性も含んでいます。
+    さらに <command>make</command> による並行ジョブを行うとビルド時やテスト時に失敗し、また 9 つのセキュリティぜい弱性も含んでいます。
      </para>
 @z
 
