@@ -49,9 +49,9 @@
 <!ENTITY os-release-type "development"> <!-- used by /etc/os-release -->
 ]]>
 
-<!ENTITY jversion        "20261130">
-<!ENTITY jversiond       "20261130">
-<!ENTITY jcorrespondSHA  "717c835e0"> <!-- lfs-git SHA 値； 本箇所での記載のみ -->
+<!ENTITY jversion        "20261206">
+<!ENTITY jversiond       "20261206">
+<!ENTITY jcorrespondSHA  "c7762f5b5"> <!-- lfs-git SHA 値； 本箇所での記載のみ -->
 <!ENTITY dir-jversion    "git-ja">
 <!ENTITY dir-jversiond   "git-sysdja">
 @z

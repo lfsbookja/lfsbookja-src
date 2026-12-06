@@ -30,11 +30,11 @@
       <firstname>Editor: Joe</firstname>
       <surname>Locash</surname>
     </author>
-
+<!--
     <author>
       <firstname>Editor: Douglas R.</firstname>
       <surname>Reno</surname>
-    </author>
+    </author> -->
   </authorgroup>
 @y
   <authorgroup>
@@ -57,11 +57,11 @@
       <firstname>編集： Joe</firstname>
       <surname>Locash</surname>
     </author>
-
+<!--
     <author>
       <firstname>編集: Douglas R.</firstname>
       <surname>Reno</surname>
-    </author>
+    </author> -->
 
     <author>
       <firstname>日本語訳： 松山 道夫</firstname>

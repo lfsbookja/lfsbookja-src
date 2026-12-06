@@ -19,13 +19,9 @@
 @z
 
 @x
-      <para><ulink url="mailto:gerard@linuxfromscratch.org">Gerard
-      Beekmans</ulink> &lt;gerard@linuxfromscratch.org&gt; &ndash;
-      LFS Creator</para>
+      <para>Gerard Beekmans &ndash; LFS Creator</para>
 @y
-      <para><ulink url="mailto:gerard@linuxfromscratch.org">Gerard
-      Beekmans</ulink> &lt;gerard@linuxfromscratch.org&gt; &ndash;
-      LFS 構築者</para>
+      <para>Gerard Beekmans &ndash; LFS 構築者</para>
 @z
 
 @x
@@ -39,13 +35,9 @@
 @z
 
 @x
-      <para><ulink url="mailto:jim@linuxfromscratch.org">Jim
-      Gifford</ulink> &lt;jim@linuxfromscratch.org&gt; &ndash; CLFS Project
-      Co-Leader</para>
+      <para>Jim Gifford &ndash; CLFS Project Co-Leader</para>
 @y
-      <para><ulink url="mailto:jim@linuxfromscratch.org">Jim
-      Gifford</ulink> &lt;jim@linuxfromscratch.org&gt; &ndash;
-      CLFS プロジェクト共同リーダー</para>
+      <para>Jim Gifford &ndash; CLFS プロジェクト共同リーダー</para>
 @z
 
 @x
@@ -65,11 +57,17 @@
 @z
 
 @x
-      <para><ulink url="mailto:ken@linuxfromscratch.org">Ken Moffat</ulink>
-      &lt;ken@linuxfromscratch.org&gt; &ndash; BLFS Editor</para>
+      <para>Ken Moffat &ndash; BLFS Editor</para>
 @y
-      <para><ulink url="mailto:ken@linuxfromscratch.org">Ken Moffat</ulink>
-      &lt;ken@linuxfromscratch.org&gt; &ndash; BLFS 編集者</para>
+      <para>Ken Moffat &ndash; BLFS 編集者</para>
+@z
+
+@x
+      <para><ulink url="mailto:renodr@linuxfromscratch.org">Doug Reno</ulink>
+      &lt;renodr@linuxfromscratch.org&gt; &ndash; LFS and BLFS Editor</para>
+@y
+      <para><ulink url="mailto:renodr@linuxfromscratch.org">Doug Reno</ulink>
+      &lt;renodr@linuxfromscratch.org&gt; &ndash; LFS および BLFS 編集者</para>
 @z
 
 @x
@@ -101,21 +99,9 @@
 @z
 
 @x
-      <para><ulink url="mailto:johan@linuxfromscratch.org">Johan
-      Lenglet</ulink> &lt;johan@linuxfromscratch.org&gt; &ndash; French LFS
-      translation project until 2008</para>
+      <para>Johan Lenglet &ndash; French LFS translation project until 2008</para>
 @y
-      <para><ulink url="mailto:johan@linuxfromscratch.org">Johan
-      Lenglet</ulink> &lt;johan@linuxfromscratch.org&gt; &ndash; フランスの LFS 翻訳プロジェクト; 2008年まで</para>
-@z
-
-@x
-      <para><ulink url="mailto:jmengual@linuxfromscratch.org">Jean-Philippe
-      Mengual </ulink> &lt;jmengual@linuxfromscratch.org&gt; &ndash; French LFS
-      translation project 2008-2016</para>
-@y
-      <para><ulink url="mailto:jmengual@linuxfromscratch.org">Jean-Philippe
-      Mengual </ulink> &lt;jmengual@linuxfromscratch.org&gt; &ndash; フランスの LFS 翻訳プロジェクト; 2008年～2016年まで</para>
+      <para>Johan Lenglet &ndash; フランスの LFS 翻訳プロジェクト; 2008年まで</para>
 @z
 
 @x
@@ -128,13 +114,9 @@
 @z
 
 @x
-      <para><ulink url="mailto:lizardo@linuxfromscratch.org">Anderson
-      Lizardo</ulink> &lt;lizardo@linuxfromscratch.org&gt; &ndash;
-      Portuguese LFS translation project historical</para>
+      <para>Anderson Lizardo &ndash; Portuguese LFS translation project historical</para>
 @y
-      <para><ulink url="mailto:lizardo@linuxfromscratch.org">Anderson
-      Lizardo</ulink> &lt;lizardo@linuxfromscratch.org&gt; &ndash;
-      ポルトガルの LFS 翻訳プロジェクト; 以前</para>
+      <para>Anderson Lizardo &ndash; ポルトガルの LFS 翻訳プロジェクト; 以前</para>
 @z
 
 @x
@@ -226,13 +208,9 @@
 @z
 
 @x
-      <para><ulink url="mailto:manuel@linuxfromscratch.org">Manuel
-      Canales Esparcia</ulink> &lt;manuel@linuxfromscratch.org&gt; &ndash;
-      lfsmirror.lfs-es.info mirror</para>
+      <para>Manuel Canales Esparcia &ndash; lfsmirror.lfs-es.info mirror</para>
 @y
-      <para><ulink url="mailto:manuel@linuxfromscratch.org">Manuel
-      Canales Esparcia</ulink> &lt;manuel@linuxfromscratch.org&gt; &ndash;
-      lfsmirror.lfs-es.info ミラー</para>
+      <para>Manuel Canales Esparcia &ndash; lfsmirror.lfs-es.info ミラー</para>
 @z
 
 @x
@@ -424,34 +402,23 @@
 @z
 
 @x
-      <para>Archaic
-      &lt;archaic@linuxfromscratch.org&gt; &ndash; LFS Technical Writer/Editor,
+      <para>Archaic &ndash; LFS Technical Writer/Editor,
       HLFS Project Leader, BLFS Editor, Hints and Patches Project
       Maintainer</para>
 @y
-      <para>Archaic
-      &lt;archaic@linuxfromscratch.org&gt; &ndash;
-      LFS テクニカルライター/編集者、HLFS プロジェクトリーダー、BLFS 編集者、ヒントプロジェクトとパッチプロジェクトの管理者</para>
+      <para>Archaic &ndash; LFS テクニカルライター/編集者、HLFS プロジェクトリーダー、BLFS 編集者、ヒントプロジェクトとパッチプロジェクトの管理者</para>
 @z
 
 @x
-      <para><ulink url="mailto:matthew@linuxfromscratch.org">Matthew
-      Burgess</ulink> &lt;matthew@linuxfromscratch.org&gt; &ndash;
-      LFS Project Leader, LFS Technical Writer/Editor</para>
+      <para>Matthew Burgess &ndash; LFS Project Leader, LFS Technical Writer/Editor</para>
 @y
-      <para><ulink url="mailto:matthew@linuxfromscratch.org">Matthew
-      Burgess</ulink> &lt;matthew@linuxfromscratch.org&gt; &ndash;
-      LFS プロジェクトリーダー、LFS テクニカルライター/編集者</para>
+      <para>Matthew Burgess &ndash; LFS プロジェクトリーダー、LFS テクニカルライター/編集者</para>
 @z
 
 @x
-      <para><ulink url="mailto:nathan@linuxfromscratch.org">Nathan
-      Coulson</ulink> &lt;nathan@linuxfromscratch.org&gt; &ndash;
-      LFS-Bootscripts Maintainer</para>
+      <para>Nathan Coulson &ndash; LFS-Bootscripts Maintainer</para>
 @y
-      <para><ulink url="mailto:nathan@linuxfromscratch.org">Nathan
-      Coulson</ulink> &lt;nathan@linuxfromscratch.org&gt; &ndash;
-      LFS-ブートスクリプトの管理者</para>
+      <para>Nathan Coulson &ndash; LFS-ブートスクリプトの管理者</para>
 @z
 
 @x
@@ -473,23 +440,15 @@
 @z
 
 @x
-      <para><ulink url="mailto:jeroen@linuxfromscratch.org">Jeroen
-      Coumans</ulink> &lt;jeroen@linuxfromscratch.org&gt; &ndash; Website
-      Developer, FAQ Maintainer</para>
+      <para>Jeroen Coumans &ndash; Website Developer, FAQ Maintainer</para>
 @y
-      <para><ulink url="mailto:jeroen@linuxfromscratch.org">Jeroen
-      Coumans</ulink> &lt;jeroen@linuxfromscratch.org&gt; &ndash; 
-      ウェブサイト開発者、FAQ 管理者</para>
+      <para>Jeroen Coumans &ndash; ウェブサイト開発者、FAQ 管理者</para>
 @z
 
 @x
-      <para><ulink url="mailto:manuel@linuxfromscratch.org">Manuel
-      Canales Esparcia</ulink> &lt;manuel@linuxfromscratch.org&gt; &ndash;
-      LFS/BLFS/HLFS XML and XSL Maintainer</para>
+      <para>Manuel Canales Esparcia &ndash; LFS/BLFS/HLFS XML and XSL Maintainer</para>
 @y
-      <para><ulink url="mailto:manuel@linuxfromscratch.org">Manuel
-      Canales Esparcia</ulink> &lt;manuel@linuxfromscratch.org&gt; &ndash;
-      LFS/BLFS/HLFS の XML と XSL の管理者</para>
+      <para>Manuel Canales Esparcia &ndash; LFS/BLFS/HLFS の XML と XSL の管理者</para>
 @z
 
 @x
@@ -505,23 +464,15 @@
 @z
 
 @x
-      <para><ulink url="mailto:jhuntwork@linuxfromscratch.org">Jeremy
-      Huntwork</ulink> &lt;jhuntwork@linuxfromscratch.org&gt; &ndash; LFS
-      Technical Writer, LFS LiveCD Maintainer</para>
+      <para>Jeremy Huntwork &ndash; LFS Technical Writer, LFS LiveCD Maintainer</para>
 @y
-      <para><ulink url="mailto:jhuntwork@linuxfromscratch.org">Jeremy
-      Huntwork</ulink> &lt;jhuntwork@linuxfromscratch.org&gt; &ndash; LFS
-      テクニカルライター、LFS LiveCD 管理者</para>
+      <para>Jeremy Huntwork &ndash; LFS テクニカルライター、LFS LiveCD 管理者</para>
 @z
 
 @x
-      <para><ulink url="mailto:bryan@linuxfromscratch.org">Bryan
-      Kadzban</ulink> &lt;bryan@linuxfromscratch.org&gt; &ndash; LFS
-      Technical Writer</para>
+      <para>Bryan Kadzban &ndash; LFS Technical Writer</para>
 @y
-      <para><ulink url="mailto:bryan@linuxfromscratch.org">Bryan
-      Kadzban</ulink> &lt;bryan@linuxfromscratch.org&gt; &ndash; LFS
-      テクニカルライター</para>
+      <para>Bryan Kadzban &ndash; LFS テクニカルライター</para>
 @z
 
 @x
@@ -537,23 +488,15 @@
 @z
 
 @x
-      <para><ulink url="mailto:nicholas@linuxfromscratch.org">Nicholas
-      Leippe</ulink> &lt;nicholas@linuxfromscratch.org&gt; &ndash; Wiki
-      Maintainer</para>
+      <para>Nicholas Leippe &ndash; Wiki Maintainer</para>
 @y
-      <para><ulink url="mailto:nicholas@linuxfromscratch.org">Nicholas
-      Leippe</ulink> &lt;nicholas@linuxfromscratch.org&gt; &ndash;
-      Wiki 管理者</para>
+      <para>Nicholas Leippe &ndash; Wiki 管理者</para>
 @z
 
 @x
-      <para><ulink url="mailto:lizardo@linuxfromscratch.org">Anderson
-      Lizardo</ulink> &lt;lizardo@linuxfromscratch.org&gt; &ndash; Website
-      Backend-Scripts Maintainer</para>
+      <para>Anderson Lizardo &ndash; Website Backend-Scripts Maintainer</para>
 @y
-      <para><ulink url="mailto:lizardo@linuxfromscratch.org">Anderson
-      Lizardo</ulink> &lt;lizardo@linuxfromscratch.org&gt; &ndash;
-      ウェブサイトのバックエンドスクリプトの管理者</para>
+      <para>Anderson Lizardo &ndash; ウェブサイトのバックエンドスクリプトの管理者</para>
 @z
 
 @x
@@ -581,13 +524,9 @@
 @z
 
 @x
-      <para><ulink url="mailto:dnicholson@linuxfromscratch.org">Dan
-      Nicholson</ulink> &lt;dnicholson@linuxfromscratch.org&gt; &ndash; LFS and
-      BLFS Editor</para>
+      <para>Dan Nicholson &ndash; LFS and BLFS Editor</para>
 @y
-      <para><ulink url="mailto:dnicholson@linuxfromscratch.org">Dan
-      Nicholson</ulink> &lt;dnicholson@linuxfromscratch.org&gt; &ndash;
-      LFS/BLFS 編集者</para>
+      <para>Dan Nicholson &ndash; LFS/BLFS 編集者</para>
 @z
 
 @x
@@ -608,31 +547,23 @@
 @z
 
 @x
-      <para><ulink url="mailto:scot@linuxfromscratch.org">Scot Mc
-      Pherson</ulink> &lt;scot@linuxfromscratch.org&gt; &ndash; LFS NNTP
-      Gateway Maintainer</para>
+      <para>Scot McPherson &ndash; LFS NNTP Gateway Maintainer</para>
 @y
-      <para><ulink url="mailto:scot@linuxfromscratch.org">Scot Mc
-      Pherson</ulink> &lt;scot@linuxfromscratch.org&gt; &ndash;
-      LFS NNTP ゲートウェイ管理者</para>
+      <para>Scot McPherson &ndash; LFS NNTP ゲートウェイ管理者</para>
 @z
 
 @x
       <para><ulink url="mailto:renodr@linuxfromscratch.org">Douglas R. Reno</ulink>
-      &lt;renodr@linuxfromscratch.org&gt; &ndash; Systemd Editor</para>
+      &lt;renodr@linuxfromscratch.org&gt; &ndash; LFS and BLFS Editor</para>
 @y
       <para><ulink url="mailto:renodr@linuxfromscratch.org">Douglas R. Reno</ulink>
-      &lt;renodr@linuxfromscratch.org&gt; &ndash; Systemd 編集者</para>
+      &lt;renodr@linuxfromscratch.org&gt; &ndash; LFS および BLFS 編集者</para>
 @z
 
 @x
-      <para><ulink url="mailto:ryan@linuxfromscratch.org">Ryan
-      Oliver</ulink> &lt;ryan@linuxfromscratch.org&gt; &ndash; CLFS Project
-      Co-Leader</para>
+      <para>Ryan Oliver &ndash; CLFS Project Co-Leader</para>
 @y
-      <para><ulink url="mailto:ryan@linuxfromscratch.org">Ryan
-      Oliver</ulink> &lt;ryan@linuxfromscratch.org&gt; &ndash;
-      CLFS プロジェクト共同リーダー</para>
+      <para>Ryan Oliver &ndash; CLFS プロジェクト共同リーダー</para>
 @z
 
 @x
@@ -652,33 +583,22 @@
 @z
 
 @x
-      <para><ulink url="mailto:jwrober@linuxfromscratch.org">James
-      Robertson</ulink> &lt;jwrober@linuxfromscratch.org&gt; &ndash; Bugzilla
-      Maintainer</para>
+      <para>James Robertson &ndash; Bugzilla Maintainer</para>
 @y
-      <para><ulink url="mailto:jwrober@linuxfromscratch.org">James
-      Robertson</ulink> &lt;jwrober@linuxfromscratch.org&gt; &ndash;
-      Bugzilla 管理者</para>
+      <para>James Robertson &ndash; Bugzilla 管理者</para>
 @z
 
 @x
-      <para><ulink url="mailto:tushar@linuxfromscratch.org">Tushar
-      Teredesai</ulink> &lt;tushar@linuxfromscratch.org&gt; &ndash; BLFS Book
-      Editor, Hints and Patches Project Leader</para>
+      <para>Tushar Teredesai &ndash; BLFS Book  Editor, Hints and Patches Project Leader</para>
 @y
-      <para><ulink url="mailto:tushar@linuxfromscratch.org">Tushar
-      Teredesai</ulink> &lt;tushar@linuxfromscratch.org&gt; &ndash;
-      BLFS ブック編集者、ヒントプロジェクト・パッチプロジェクトのリーダー</para>
+      <para>Tushar Teredesai &ndash; BLFS ブック編集者、ヒントプロジェクト・パッチプロジェクトのリーダー</para>
 @z
 
 @x
-      <para><ulink url="mailto:jeremy@linuxfromscratch.org">Jeremy
-      Utley</ulink> &lt;jeremy@linuxfromscratch.org&gt; &ndash; LFS Technical
-      Writer, Bugzilla Maintainer, LFS-Bootscripts Maintainer</para>
+      <para>Jeremy Utley &ndash; LFS Technical Writer, Bugzilla Maintainer, 
+      LFS-Bootscripts Maintainer</para>
 @y
-      <para><ulink url="mailto:jeremy@linuxfromscratch.org">Jeremy
-      Utley</ulink> &lt;jeremy@linuxfromscratch.org&gt; &ndash; 
-      LFS テクニカルライター、Bugzilla 管理者、LFS-ブートスクリプト管理者</para>
+      <para>Jeremy Utley &ndash; LFS テクニカルライター、Bugzilla 管理者、LFS-ブートスクリプト管理者</para>
 @z
 
 @x

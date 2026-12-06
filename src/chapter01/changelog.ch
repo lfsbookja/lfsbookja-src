@@ -38,6 +38,120 @@
 @z
 
 @x
+      <para>2026-12-01</para>
+      <itemizedlist>
+        <listitem>
+          <para>[bdubbs] - Update to expat-2.11.0 (Security Update). Fixes
+          <ulink url="&lfs-ticket-root;6088">#6088</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to flex-2.7.12. Fixes
+          <ulink url="&lfs-ticket-root;6082">#6082</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to gawk-5.4.2. Fixes
+          <ulink url="&lfs-ticket-root;6085">#6085</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to kmod-34.4. Fixes
+          <ulink url="&lfs-ticket-root;6089">#6089</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to libffi-3.8.2 (Security Update). Fixes
+          <ulink url="&lfs-ticket-root;6080">#6080</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to iana-etc-20261124. Addresses
+          <ulink url="&lfs-ticket-root;5006">#5006</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to linux-7.3.6. Fixes
+          <ulink url="&lfs-ticket-root;6086">#6096</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to man-db-2.13.3. Fixes
+          <ulink url="&lfs-ticket-root;6083">#6083</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to packaging-26.4 (Python module). Fixes
+          <ulink url="&lfs-ticket-root;6090">#6090</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to pkgconf-3.0.11 (Security Update). Fixes
+          <ulink url="&lfs-ticket-root;6081">#6081</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to shadow-4.20.4 (Security Update). Fixes
+          <ulink url="&lfs-ticket-root;6087">#6087</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to vim-9.2.1434. Addresses
+          <ulink url="&lfs-ticket-root;4500">#4500</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to zstd-1.6.0. Fixes
+          <ulink url="&lfs-ticket-root;6091">#6091</ulink>.</para>
+        </listitem>
+      </itemizedlist>
+@y
+      <para>2026-12-01</para>
+      <itemizedlist>
+        <listitem>
+          <para>[bdubbs] - expat-2.11.0 (セキュリティアップデート) へのアップデート。
+          <ulink url="&lfs-ticket-root;6088">#6088</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - flex-2.7.12 へのアップデート。
+          <ulink url="&lfs-ticket-root;6082">#6082</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - gawk-5.4.2 へのアップデート。
+          <ulink url="&lfs-ticket-root;6085">#6085</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - kmod-34.4 へのアップデート。
+          <ulink url="&lfs-ticket-root;6089">#6089</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - libffi-3.8.2 (セキュリティアップデート) へのアップデート。
+          <ulink url="&lfs-ticket-root;6080">#6080</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - iana-etc-20261124 へのアップデート。
+          <ulink url="&lfs-ticket-root;5006">#5006</ulink> にて言及。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - linux-7.3.6 へのアップデート。
+          <ulink url="&lfs-ticket-root;6086">#6096</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - man-db-2.13.3 へのアップデート。
+          <ulink url="&lfs-ticket-root;6083">#6083</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - packaging-26.4 (Python モジュール) へのアップデート。
+          <ulink url="&lfs-ticket-root;6090">#6090</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - pkgconf-3.0.11 (セキュリティアップデート) へのアップデート。
+          <ulink url="&lfs-ticket-root;6081">#6081</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - shadow-4.20.4 (セキュリティアップデート) へのアップデート。
+          <ulink url="&lfs-ticket-root;6087">#6087</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - vim-9.2.1434 へのアップデート。
+          <ulink url="&lfs-ticket-root;4500">#4500</ulink> にて言及。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - zstd-1.6.0 へのアップデート。
+          <ulink url="&lfs-ticket-root;6091">#6091</ulink> を Fix に。</para>
+        </listitem>
+      </itemizedlist>
+@z
+
+@x
       <para>2026-11-17</para>
       <itemizedlist>
         <listitem>
