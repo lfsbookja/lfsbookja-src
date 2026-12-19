@@ -69,10 +69,10 @@
 @z
 
 @x
-    <para>Now, make some changes to allow the package with gcc-15.1 or later:</para>
+    <para>Now, make some changes to allow the package with tcl9.0.4 or later:</para>
 @y
     <para>
-    パッケージが gcc-15.1 以降に対応するための変更を加えます。
+    パッケージが tcl9.0.4 以降に対応するための変更を加えます。
     </para>
 @z
 

@@ -93,6 +93,16 @@
 @z
 
 @x
+    <para>Six tests are known to fail in op/magic.t due to changes in 
+    coreutils 9.12 and later.</para>
+@y
+    <para>
+    op/magic.t にあるテストが 6 つ失敗します。
+    これは coreutils 9.12 およびそれ以降への変更を行ったためです。
+    </para>
+@z
+
+@x
     <para>Install the package and clean up:</para>
 @y
     <para>パッケージはインストールしクリーンアップします。</para>

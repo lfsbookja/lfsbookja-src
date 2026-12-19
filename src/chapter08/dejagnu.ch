@@ -21,6 +21,14 @@
 @z
 
 @x
+    <para>First fix a file to make it compatible with tcl9.</para>
+@y
+    <para>
+    tcl9 との互換のため、ファイルを 1 つ修正します。
+    </para>
+@z
+
+@x
     <para>The upstream recommends building DejaGNU in a dedicated build
     directory:</para>
 @y

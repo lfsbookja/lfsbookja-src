@@ -13,14 +13,14 @@
     <para>The commands in the remainder of this book must be performed while
     logged in as user <systemitem class="username">root</systemitem> and no
     longer as user <systemitem class="username">lfs</systemitem>. Also, double
-    check that <envar>$LFS</envar> is set in <systemitem
+    check that the <envar>LFS</envar> variable is set in <systemitem
     class="username">root</systemitem>'s environment.</para>
 @y
     <para>
     本書のこれ以降で実行するコマンドはすべて <systemitem
     class="username">root</systemitem> ユーザーでログインして実行します。
     もう <systemitem class="username">lfs</systemitem> ユーザーは不要です。
-    <systemitem class="username">root</systemitem> ユーザーの環境にて環境変数 <envar>$LFS</envar> がセットされていることを今一度確認してください。
+    <systemitem class="username">root</systemitem> ユーザーの環境にて環境変数 <envar>LFS</envar> がセットされていることを今一度確認してください。
     </para>
 @z
 

@@ -222,15 +222,15 @@
 @z
 
 @x
-    <warning><para>If <envar>LFS</envar> is not properly set, and despite the
-    recommendations, you are building as
+    <warning><para>If the <envar>LFS</envar> variable is not properly set, and
+    despite the recommendations, you are building as
     <systemitem class="username">root</systemitem>, the next command will
     install the newly built Glibc to your host system, which will almost
     certainly render it unusable. So double-check that the environment is
     correctly set, and that you are not &root;, before running the following command.</para></warning>
 @y
     <warning><para>
-    <envar>LFS</envar> が適切に設定されていない状態で、推奨する方法とは異なり <systemitem class="username">root</systemitem> によってビルドを行うと、次のコマンドはビルドした Glibc をホストシステムにインストールしてしまいます。
+    <envar>LFS</envar> 変数が適切に設定されていない状態で、推奨する方法とは異なり <systemitem class="username">root</systemitem> によってビルドを行うと、次のコマンドはビルドした Glibc をホストシステムにインストールしてしまいます。
     これを行ってしまうと、ほぼ間違いなくホストが利用不能になります。
     したがってその環境変数が適切に設定されていること、&root; ユーザーではないことを確認してから、以下のコマンドを実行してください。
     </para></warning>

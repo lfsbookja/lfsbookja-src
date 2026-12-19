@@ -95,11 +95,11 @@
 @z
 
 @x
-    <para>Two tests, <literal>test_os2</literal> and
-    <literal>test_httplib</literal>, are known to fail.</para> 
+    <para>Two tests, <literal>test_getlogin</literal> and
+    <literal>test_httplib</literal>, are known to fail in the LFS chroot environment.</para> 
 @y
     <para>
-    <literal>test_os2</literal>、<literal>test_httplib</literal> という 2 つのテストが失敗します。
+    <literal>test_getlogin</literal>、<literal>test_httplib</literal> という 2 つのテストが LFS chroot 環境下においては失敗します。
     </para>
 @z
 

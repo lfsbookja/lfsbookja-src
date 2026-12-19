@@ -61,10 +61,10 @@
         <para>&Download;: <ulink url="&patches-root;&coreutils-i18n-patch;"/></para>
 @z
 
-@x Expect GCC15 Patch
-        <para>Download: <ulink url="&patches-root;&expect-gcc15-patch;"/></para>
+@x Expect tcl9 Patch
+        <para>Download: <ulink url="&patches-root;&expect-tcl9-patch;"/></para>
 @y
-        <para>&Download;: <ulink url="&patches-root;&expect-gcc15-patch;"/></para>
+        <para>&Download;: <ulink url="&patches-root;&expect-tcl9-patch;"/></para>
 @z
 
 @x Glibc Upstream Fixes Patch

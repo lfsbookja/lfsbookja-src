@@ -38,6 +38,88 @@
 @z
 
 @x
+      <para>2026-12-15</para>
+      <itemizedlist>
+        <listitem>
+          <para>[bdubbs] - Update to dbus-1.16.6 (Security Update). Fixes
+          <ulink url="&lfs-ticket-root;6099">#6099</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to libffi-3.8.3 (Security Update). Fixes
+          <ulink url="&lfs-ticket-root;6097">#6097</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to linux-7.3.8. Fixes
+          <ulink url="&lfs-ticket-root;6093">#6093</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to openssl-4.1.1 (Security Update). Fixes
+          <ulink url="&lfs-ticket-root;6094">#6094</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to procps-ng-4.0.8. Fixes
+          <ulink url="&lfs-ticket-root;6203">#6103</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to Python3-3.15.3 (Security Update). Fixes
+          <ulink url="&lfs-ticket-root;6102">#6102</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to sqlite-autoconf-3550000 (3.55.0). Fixes
+          <ulink url="&lfs-ticket-root;6098">#6098</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to tcl-9.0.4. Fixes 
+          <ulink url="&lfs-ticket-root;5570">#5570</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Update to xz-5.8.5 (Security Update). Fixes
+          <ulink url="&lfs-ticket-root;6096">#6096</ulink>.</para>
+        </listitem>
+      </itemizedlist>
+@y
+      <para>2026-12-15</para>
+      <itemizedlist>
+        <listitem>
+          <para>[bdubbs] - dbus-1.16.6 (セキュリティアップデート) へのアップデート。
+          <ulink url="&lfs-ticket-root;6099">#6099</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - libffi-3.8.3 (セキュリティアップデート) へのアップデート。
+          <ulink url="&lfs-ticket-root;6097">#6097</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - linux-7.3.8 へのアップデート。
+          <ulink url="&lfs-ticket-root;6093">#6093</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - openssl-4.1.1 (セキュリティアップデート) へのアップデート。
+          <ulink url="&lfs-ticket-root;6094">#6094</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - procps-ng-4.0.8 へのアップデート。
+          <ulink url="&lfs-ticket-root;6203">#6103</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Python3-3.15.3 (セキュリティアップデート) へのアップデート。
+          <ulink url="&lfs-ticket-root;6102">#6102</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - sqlite-autoconf-3550000 (3.55.0) へのアップデート。
+          <ulink url="&lfs-ticket-root;6098">#6098</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - tcl-9.0.4 へのアップデート。
+          <ulink url="&lfs-ticket-root;5570">#5570</ulink> を Fix に。</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - xz-5.8.5 (セキュリティアップデート) へのアップデート。
+          <ulink url="&lfs-ticket-root;6096">#6096</ulink> を Fix に。</para>
+        </listitem>
+      </itemizedlist>
+@z
+
+@x
       <para>2026-12-01</para>
       <itemizedlist>
         <listitem>
@@ -66,7 +148,7 @@
         </listitem>
         <listitem>
           <para>[bdubbs] - Update to linux-7.3.6. Fixes
-          <ulink url="&lfs-ticket-root;6086">#6096</ulink>.</para>
+          <ulink url="&lfs-ticket-root;6086">#60r8</ulink>.</para>
         </listitem>
         <listitem>
           <para>[bdubbs] - Update to man-db-2.13.3. Fixes

@@ -361,9 +361,9 @@
             <command>cat /usr/include/linux/version.h</command>)
             or if you want to upgrade it anyway, following
             <xref linkend='ch-tools-linux-headers'/> (but removing
-            <envar>$LFS</envar> from the <command>cp</command> command).
+            <command>$LFS</command> from the <command>cp</command> command).
 @y
-            (現時点の API ヘッダーバージョンは <command>cat /usr/include/linux/version.h</command> により確認することができますが) &min-kernel; よりも古い API ヘッダーをアップグレードする場合は、<xref linkend='ch-tools-linux-headers'/> の説明に従ってください (ただし <command>cp</command> コマンドからは <envar>$LFS</envar> を取り除いてください)。
+            (現時点の API ヘッダーバージョンは <command>cat /usr/include/linux/version.h</command> により確認することができますが) &min-kernel; よりも古い API ヘッダーをアップグレードする場合は、<xref linkend='ch-tools-linux-headers'/> の説明に従ってください (ただし <command>cp</command> コマンドからは <command>$LFS</command> を取り除いてください)。
 @z
 
 @x

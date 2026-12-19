@@ -4,9 +4,9 @@
 % This is a CTIE change file for the original XML source of the LFSbook.
 %
 @x
-  <title>Adding the LFS User</title>
+  <title>Adding the <systemitem class='username'>lfs</systemitem> User</title>
 @y
-  <title>LFS ユーザーの追加</title>
+  <title><systemitem class='username'>lfs</systemitem> ユーザーの追加</title>
 @z
 
 @x

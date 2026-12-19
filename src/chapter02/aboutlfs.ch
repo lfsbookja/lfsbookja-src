@@ -4,9 +4,9 @@
 % This is a CTIE change file for the original XML source of the LFSbook.
 %
 @x
-  <title>Setting the $LFS Variable and the Umask</title>
+  <title>Setting the <envar>LFS</envar> Variable and the Umask</title>
 @y
-  <title>変数 $LFS と umask の設定</title>
+  <title>変数 <envar>LFS</envar> と umask の設定</title>
 @z
 
 @x
@@ -73,15 +73,15 @@
 @z
 
 @x
-  <para>Do not forget to check that <envar>LFS</envar> is set and the
-  umask is set to <literal>022</literal> whenever
+  <para>Do not forget to check that the <envar>LFS</envar> variable is set and
+  the umask is set to <literal>022</literal> whenever
   you leave and reenter the current working environment (such as when doing a
   <command>su</command> to <systemitem class="username">root</systemitem> or
   another user). Check that the <envar>LFS</envar> variable is set up
   properly with:</para>
 @y
   <para>
-  <envar>$LFS</envar> がセットされていて、umask は <literal>022</literal> に設定されていることを忘れずに確認してください。
+  <envar>$LFS</envar> 変数がセットされていて、umask は <literal>022</literal> に設定されていることを忘れずに確認してください。
   特に、別ユーザーでログインし直した場合 (<command>su</command> コマンドによって <systemitem
   class="username">root</systemitem> ユーザーや別のユーザーでログインした場合) には、忘れずに確認してください。
   </para>
@@ -119,11 +119,11 @@
 
 @x
   <para>If any output of these two commands is incorrect, use the command
-  given earlier on this page to set <envar>$LFS</envar> to the correct
+  given earlier on this page to set <envar>LFS</envar> to the correct
   directory name and set umask to <literal>022</literal>.</para></caution>
 @y
   <para>
-  上の 2 つのコマンドの出力が正しくない場合は、冒頭に示したコマンド実行により <envar>$LFS</envar> 変数に正しいディレクトリを設定し、umask には <literal>022</literal> を設定してください。
+  上の 2 つのコマンドの出力が正しくない場合は、冒頭に示したコマンド実行により <envar>LFS</envar> 変数に正しいディレクトリを設定し、umask には <literal>022</literal> を設定してください。
   </para></caution>
 @z
 

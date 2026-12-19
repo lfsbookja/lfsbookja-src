@@ -410,16 +410,16 @@
           </para>
 @z
 
-@x and の除去
+@x
           <parameter>
-            Mark VGA/VBE/EFI FB as generic system framebuffer
-          </parameter> and
-          <parameter>Simple framebuffer driver</parameter>
+            EFI framebuffer driver
+            </parameter> and/or
+          <parameter>VESA framebuffer driver</parameter>
 @y
           <parameter>
-            Mark VGA/VBE/EFI FB as generic system framebuffer
-          </parameter>,
-          <parameter>Simple framebuffer driver</parameter>
+            EFI framebuffer driver
+            </parameter> または
+          <parameter>VESA framebuffer driver</parameter>
 @z
 @x
           <para>These allow to use the VESA framebuffer (or the EFI
@@ -427,12 +427,16 @@
           The VESA framebuffer will be set up by GRUB (or the EFI
           framebuffer will be set up by the UEFI firmware), so the DRM panic
           handler can function before the GPU-specific DRM driver is
-          loaded.</para>
+          loaded. You can enable only one of those options if you know
+          which boot system will be used, but enabling both does not
+          hurt.</para>
 @y
           <para>
           これは DRM デバイスとして VESA フレームバッファーを利用するようにします (UEFI 経由により LFS システムを起動する場合には EFI フレームバッファーを利用するようにします)。
           VESA フレームバッファーは GRUB によって (あるいは EFI フレームバッファーにおいては UEFI ファームウェアによって) 設定されます。
           したがって DRM におけるパニック処理は、GPU 固有の DRM ドライバーがロードされる前であっても正しく機能します。
+          どのブートシステムを採用するべきかが分かっていれば、そのいずれかを選択します。
+          仮に両方を有効にしても支障はありません。
           </para>
 @z
 

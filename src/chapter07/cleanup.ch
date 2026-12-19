@@ -203,7 +203,7 @@
       Since the sources are located under
       <filename class="directory">$LFS</filename>, they are included in the
       backup archive as well, so they do not need to be downloaded again. After
-      checking that <envar>$LFS</envar> is set properly, you can
+      checking that the <envar>LFS</envar> variable is properly set, you can
       restore the backup by executing the following commands:
 @y
       誤操作をしてしまい、初めからやり直す必要が出てきたとします。
