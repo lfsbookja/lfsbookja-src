@@ -75,16 +75,6 @@
 @z
 
 @x
-    <para>Add the version to the documentation directory name, to be
-    consistent with other packages:</para>
-@y
-    <para>
-    ドキュメントディレクトリにバージョンを含めます。
-    他のパッケージとの整合をとるためです。
-    </para>
-@z
-
-@x
     <para>If desired, install some additional documentation:</para>
 @y
     <para>

@@ -734,6 +734,25 @@
 @z
 
 @x
+    <title>Configuring Linux Inotify Limits</title>
+@y
+    <title>Linux Inotify Limits の設定</title>
+@z
+
+@x
+      Many applications invoke the
+      <ulink role='man' url='&man;/inotify.7'>inotify(7)</ulink> API to
+      monitor filesystem events.  The default limits of the inotify
+      resources are too tight for some of those applications, increase them
+      now:
+@y
+      多くのアプリケーションでは <ulink
+      role='man' url='&man;/inotify.7'>inotify(7)</ulink> API を使って、ファイルシステム内のイベントを監視しています。
+      inotify リソースのデフォルト制限は、そういったアプリケーションにとって非常に厳しいものとなっています。
+      そこでその制限値をここで増やします。
+@z
+
+@x
     <title>Contents of Linux</title>
 @y
     <title>&ContentsOf1;Linux&ContentsOf2;</title>

@@ -51,6 +51,17 @@
 -->
 
    <listitem>
+      <para>2026-12-24</para>
+      <itemizedlist>
+        <listitem>
+          <para>[matsuand] -
+          r13.1-53 (39ab1b556) までの対応。
+          </para>
+        </listitem>
+      </itemizedlist>
+   </listitem>
+
+   <listitem>
       <para>2026-12-19</para>
       <itemizedlist>
         <listitem>
